@@ -1,0 +1,14 @@
+[project]
+name = "wrapdoc-cli"
+version = "0.1.0"
+description = "Wrap markdown paragraphs to a target width while keeping code blocks intact."
+authors = [{ name = "Felix Dekker" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+wrapdoc = "wrapdoc.wrap:main"
+
+[tool.setuptools]
+packages = ["wrapdoc"]
